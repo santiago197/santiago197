@@ -8,16 +8,16 @@ Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy
 
 ## ⭐ Proyecto destacado
 
-### [order-service](https://github.com/santiago197/Back-Eccomerce): webhook de pedidos → ERP, confiable e idempotente
+### [WallyBot](https://wa.me/573505130893): bots de WhatsApp para PYMES colombianas
 
-Node.js 24 · Express 5 · SQLite (`node:sqlite`) · Zod · Pino · `node:test`
+SaaS multi-tenant en producción, con clientes activos. **[Prueba el bot de demostración en WhatsApp →](https://wa.me/573505130893)**
 
-- Valida la firma **HMAC-SHA256 sobre el body crudo** (`timingSafeEqual`), con anti-replay opcional.
-- **Idempotencia en dos capas** (`order_id` + `Idempotency-Key` hacia el ERP): los reenvíos de la tienda y los timeouts ambiguos no duplican pedidos.
-- **Outbox persistente y worker** con lease, backoff exponencial con jitter y `Retry-After`; el estado del pedido es consultable (`PENDING → PROCESSING → SENT | RETRYING | FAILED`).
-- Dinero en **enteros (BigInt)**: prorrateo de descuentos con el invariante `totalNet = bruto − descuento` probado con 2000 pedidos aleatorios.
-- **88 pruebas** sin infraestructura externa, con un ERP simulado que falla el 30 % de las veces.
-- Diseño documentado antes de codificar: [`docs/ODD.md`](https://github.com/santiago197/Back-Eccomerce/blob/main/docs/ODD.md) (decisiones, alternativas descartadas y contratos).
+Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude API
+
+- **Agendamiento de citas** por WhatsApp, con flujos conversacionales apoyados en IA.
+- **Multi-tenant:** cada negocio tiene su propio bot y configuración.
+- **Panel de administración** (Next.js) y analítica de conversaciones.
+- Integración con la **WhatsApp Cloud API** y la **Claude API**.
 
 ## 🤖 Cómo uso IA para construir software
 
