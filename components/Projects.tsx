@@ -61,7 +61,7 @@ const PROJECTS: Project[] = [
     type: 'Plataforma médica · SaaS',
     description:
       'Plataforma digital para gestión de pacientes y agendamiento de citas médicas. Funcionalidades de registro de historial clínico, comunicación con médicos y notificaciones automáticas.',
-    url: 'https://enfercare.com/',
+    url: 'https://enfercare.com.co/',
     stack: ['WordPress', 'Elementor', 'PHP', 'MySQL'],
     accent: '#DC2626',
   },
@@ -70,8 +70,8 @@ const PROJECTS: Project[] = [
     title: 'WallyBot',
     type: 'SaaS · Bots de WhatsApp',
     description:
-      'Plataforma SaaS multi-tenant de bots de WhatsApp para PYMES colombianas: agendamiento de citas, flujos conversacionales con IA, panel de administración y analítica de conversaciones. Con clientes activos en producción. Prueba el bot de demostración.',
-    url: 'https://api.whatsapp.com/send/?phone=%2B573505130893&text&type=phone_number&app_absent=0',
+      'Plataforma SaaS multi-tenant de bots de WhatsApp para PYMES colombianas: agendamiento de citas, flujos conversacionales con IA, panel de administración y analítica de conversaciones. Con clientes activos en producción.',
+    url: 'https://wallybot.co',
     stack: ['Node.js', 'Express', 'Next.js', 'Supabase', 'WhatsApp Cloud API', 'Claude API'],
     accent: '#16A34A',
   },
