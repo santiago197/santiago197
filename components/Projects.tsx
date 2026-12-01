@@ -16,16 +16,6 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
-    slug: 'order-service',
-    title: 'order-service',
-    type: 'Backend · Integración de pedidos con ERP',
-    description:
-      'Servicio que recibe pedidos de una tienda por webhook firmado (HMAC-SHA256), los convierte al formato del ERP y los entrega de forma idempotente, con reintentos con backoff y estado consultable. Outbox persistente, dinero en enteros y 88 pruebas automáticas. Diseño documentado en un ODD.',
-    url: 'https://github.com/santiago197/Back-Eccomerce',
-    stack: ['Node.js 24', 'Express', 'SQLite', 'Zod', 'node:test'],
-    accent: '#00E5FF',
-  },
-  {
     slug: 'seleccionadm',
     title: 'Sistema Selección Admins PH',
     type: 'Aplicación web · SaaS',
