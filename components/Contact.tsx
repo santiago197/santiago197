@@ -66,7 +66,7 @@ export function Contact() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="font-playfair italic text-4xl lg:text-5xl text-[var(--brand-text)] mb-10 leading-tight">
-              ¿Tienes un proyecto?
+              ¿Buscas a alguien para tu equipo?
               <br />
               Hablemos.
             </h2>
@@ -192,7 +192,7 @@ export function Contact() {
                   value={form.mensaje}
                   onChange={handleChange}
                   rows={5}
-                  placeholder="Cuéntame sobre tu proyecto..."
+                  placeholder="Cuéntame sobre el rol o el proyecto..."
                   required
                   className={`${inputClass} resize-none`}
                 />

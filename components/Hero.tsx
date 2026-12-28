@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { AgentPanel } from '@/components/AgentPanel'
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 24 },
@@ -36,8 +37,8 @@ export function Hero() {
               {...fadeUp(0)}
               className="font-mono text-[11px] tracking-[0.2em] uppercase text-[var(--brand-cyan)] mb-6 flex items-center gap-3"
             >
-              <span className="inline-block w-6 h-px bg-[var(--brand-cyan)]" />
-              DISPONIBLE PARA PROYECTOS · BOGOTÁ, CO
+              <span className="inline-block w-6 h-px shrink-0 bg-[var(--brand-cyan)]" />
+              Abierto a roles Backend, Frontend e IA Engineer · Bogotá
             </motion.p>
 
             <motion.h1
@@ -56,8 +57,10 @@ export function Hero() {
               Full Stack Developer
               <br />
               <span className="text-[var(--brand-text)] font-medium">
-                Python · TypeScript · Node.js · .NET 8 · LLM y agentes
+                Servidores MCP · Modelos LLM · Orquestación de agentes
               </span>
+              <br />
+              <span className="text-base">Python · TypeScript · Node.js · .NET 8</span>
               <br />
               <span className="text-sm">
                 Estudiante de la Maestría en Inteligencia Artificial · Universidad Sergio Arboleda
@@ -83,52 +86,8 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* Right: code block — hidden on mobile */}
-          <motion.div
-            {...fadeUp(0.4)}
-            className="hidden lg:block"
-            style={{ rotate: -2 }}
-          >
-            <div className="bg-[#0D1117] border border-[var(--brand-cyan)]/15 rounded-xl p-6 shadow-[0_24px_64px_rgba(0,0,0,0.5),0_0_0_1px_rgba(0,229,255,0.06)] font-mono text-[13px] leading-[1.9]">
-              {/* window chrome */}
-              <div className="flex items-center gap-2 mb-5">
-                <span className="w-3 h-3 rounded-full bg-[#FF5F57]" />
-                <span className="w-3 h-3 rounded-full bg-[#FEBC2E]" />
-                <span className="w-3 h-3 rounded-full bg-[#28C840]" />
-                <span className="ml-2 text-[10px] text-[#444] tracking-wide">migration.cs</span>
-              </div>
-              <pre className="whitespace-pre-wrap overflow-hidden">
-                <span className="text-[#6A737D]">{'// Migración paralela con SignalR\n'}</span>
-                <span className="text-[#F97583]">await </span>
-                <span className="text-[#B392F0]">Parallel</span>
-                <span className="text-[#E8EDF2]">.</span>
-                <span className="text-[#B392F0]">ForEachAsync</span>
-                <span className="text-[#E8EDF2]">{'(proveedores,\n'}</span>
-                <span className="text-[#E8EDF2]">{'  '}</span>
-                <span className="text-[#F97583]">new </span>
-                <span className="text-[#79B8FF]">ParallelOptions</span>
-                <span className="text-[#E8EDF2]">{' {\n'}</span>
-                <span className="text-[#E8EDF2]">{'    MaxDegreeOfParallelism = '}</span>
-                <span className="text-[#79B8FF]">8</span>
-                <span className="text-[#E8EDF2]">{'\n  },\n'}</span>
-                <span className="text-[#F97583]">{'  async '}</span>
-                <span className="text-[#E8EDF2]">{'(proveedor, ct) => {\n'}</span>
-                <span className="text-[#F97583]">{'    await '}</span>
-                <span className="text-[#B392F0]">MigrarProveedorAsync</span>
-                <span className="text-[#E8EDF2]">{'(proveedor, ct);\n'}</span>
-                <span className="text-[#F97583]">{'    await '}</span>
-                <span className="text-[#E8EDF2]">{'_hub.Clients.All\n'}</span>
-                <span className="text-[#E8EDF2]">{'      .'}</span>
-                <span className="text-[#B392F0]">SendAsync</span>
-                <span className="text-[#E8EDF2]">{'(\n        '}</span>
-                <span className="text-[#9ECBFF]">"ProgresoActualizado"</span>
-                <span className="text-[#E8EDF2]">{',\n        '}</span>
-                <span className="text-[#00E5FF]">++procesados</span>
-                <span className="text-[#E8EDF2]">{', total, ct);\n'}</span>
-                <span className="text-[#E8EDF2]">{'  });\n'}</span>
-              </pre>
-            </div>
-          </motion.div>
+          {/* Right: AI work panel */}
+          <AgentPanel />
         </div>
       </div>
     </section>

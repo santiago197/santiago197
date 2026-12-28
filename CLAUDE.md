@@ -33,6 +33,7 @@ Single-page portfolio built with **Next.js 16 App Router**, **TypeScript**, and 
 | `app/page.tsx` | Composes all section components |
 | `components/Navigation.tsx` | Fixed nav, theme toggle and mobile menu |
 | `components/Hero.tsx` | Name, stack, CTAs and CV download |
+| `components/AgentPanel.tsx` | Hero panel: MCP server, agent orchestration, LLM evaluation |
 | `components/About.tsx` | Bio and stats |
 | `components/Experience.tsx` | Career timeline (`EXPERIENCES` array) |
 | `components/Projects.tsx` | Project cards (`PROJECTS` array; `url` is optional) |
