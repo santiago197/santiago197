@@ -2,7 +2,7 @@
 
 **Full Stack Developer · Backend con Python, Node.js y .NET · LLM y evaluación de modelos** — Bogotá, Colombia
 
-Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy trabajo en **Sumz** (Grupo Santo Domingo) con un módulo de contratación en producción (Node.js, TypeScript, Effect, React, PostgreSQL, GCP) y un flujo con LLM en Python y LangGraph en curso. Estudio la **Maestría en Inteligencia Artificial** (Universidad Sergio Arboleda) y desarrollo con agentes de IA siguiendo un proceso de especificación y revisión.
+Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy trabajo en **Sumz** (Grupo Santo Domingo) donde tengo en producción un módulo de contratación (Node.js, TypeScript, Effect, React, PostgreSQL, GCP) y un servidor MCP en Python que genera precontratos desde Claude. Estudio la **Maestría en Inteligencia Artificial** (Universidad Sergio Arboleda) y desarrollo con agentes de IA siguiendo un proceso de especificación y revisión.
 
 [Portafolio web](https://santiagorodriguez.vercel.app) · [LinkedIn](https://www.linkedin.com/in/santiago-rodriguezp/) · [Descargar CV](public/cv/Cv_Santiago_Rodriguez_2026.pdf)
 
@@ -18,6 +18,14 @@ Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude, OpenA
 - **Capa de LLM con failover** entre tres proveedores, timeouts, alerta por caída sostenida y prompt caching.
 - **Webhooks verificados** con HMAC-SHA256 y 143 archivos de pruebas automatizadas.
 - **Panel de administración** en Next.js, con agenda y analítica por negocio.
+
+## 📄 Servidor MCP de precontratos (Sumz)
+
+Python · MCP · GCP · Claude Code
+
+- **13 herramientas** para leer documentos, validar la solicitud, generar el precontrato en Word y ajustarlo.
+- **Generación determinística:** el documento sale de plantillas aprobadas y código, sin que el modelo invente cláusulas. Una persona lo revisa siempre.
+- **Mods para Claude Code** que muestran el estado de cada contrato, el costo, los tokens y el tiempo de la sesión.
 
 ## 🎓 Proyectos de la Maestría en IA
 
@@ -36,7 +44,7 @@ Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude, OpenA
 
 | Área | Tecnologías |
 |---|---|
-| Python e IA | Python, LangGraph, APIs de Claude, OpenAI y Gemini, scikit-learn, TensorFlow / Keras, Transformers |
+| Python e IA | Python, MCP, LangGraph, APIs de Claude, OpenAI y Gemini, scikit-learn, TensorFlow / Keras, Transformers |
 | Backend | Node.js, TypeScript, Effect, .NET 8 / C#, ASP.NET Core, Entity Framework, SignalR |
 | Frontend | React, Next.js, Tailwind CSS, MUI, TanStack Query |
 | Datos | PostgreSQL, SQL Server, Supabase |

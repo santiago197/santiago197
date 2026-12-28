@@ -90,8 +90,9 @@ export function About() {
               <span className="text-[var(--brand-text)] font-medium">
                 {' '}TypeScript, React y Node.js sobre GCP
               </span>
-              , y desarrollo soluciones con modelos de lenguaje en{' '}
-              <span className="text-[var(--brand-text)] font-medium">Python y LangGraph</span>.
+              , y desarrollé en{' '}
+              <span className="text-[var(--brand-text)] font-medium">Python un servidor MCP</span>{' '}
+              que genera precontratos desde Claude.
               Dirijo agentes de IA (Claude Code) para entregar módulos completos con pruebas
               automatizadas.
             </p>
