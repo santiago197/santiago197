@@ -128,7 +128,7 @@ export function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+            <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-2 gap-4">
                 <div>
                   <label htmlFor="nombre" className="block font-mono text-[10px] text-[var(--brand-muted)] uppercase tracking-wider mb-1.5">
@@ -200,7 +200,7 @@ export function Contact() {
 
               <button
                 type="submit"
-                className="w-full py-3 rounded-md bg-[var(--brand-cyan)] text-[#0A0A0F] font-mono text-xs font-bold tracking-widest uppercase hover:opacity-90 transition-opacity"
+                className="w-full py-3 rounded-md bg-[var(--brand-cyan)] text-white dark:text-[#0A0A0F] font-mono text-xs font-bold tracking-widest uppercase hover:opacity-90 transition-opacity"
                 aria-label="Enviar mensaje por WhatsApp"
               >
                 ENVIAR POR WHATSAPP →

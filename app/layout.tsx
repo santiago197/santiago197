@@ -26,6 +26,7 @@ const playfairDisplay = Playfair_Display({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://santiagorodriguez.vercel.app'),
   title: 'Santiago Rodríguez — Full Stack Developer | Python · LLM · Node.js · .NET',
   description:
     'Full Stack Developer con 6+ años de experiencia en Node.js, TypeScript, React y .NET 8. Servidores MCP en Python y evaluación de soluciones con LLM. Estudiante de la Maestría en Inteligencia Artificial. Bogotá, Colombia.',

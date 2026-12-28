@@ -62,7 +62,7 @@ Python · MCP · GCP · Claude Code
 
 ## Sobre este repositorio
 
-Este repo contiene el código de mi [portafolio web](https://santiagorodriguez.vercel.app), construido con Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS y shadcn/ui, y desplegado en Vercel. Su README es también mi presentación en el perfil de GitHub.
+Este repo contiene el código de mi [portafolio web](https://santiagorodriguez.vercel.app), construido con Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS y shadcn/ui, y desplegado en Vercel. Su README es también mi presentación en el perfil de GitHub.
 
 El formulario de contacto abre WhatsApp con un mensaje prellenado, sin backend.
 

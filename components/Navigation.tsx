@@ -17,6 +17,10 @@ export function Navigation() {
   const [activeId, setActiveId] = useState('inicio')
   const [menuOpen, setMenuOpen] = useState(false)
   const { theme, setTheme } = useTheme()
+  // El tema solo se conoce en el navegador: hasta montar, se usa el mismo valor que el servidor.
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
+  const isDark = !mounted || theme === 'dark'
 
   useEffect(() => {
     const observers: IntersectionObserver[] = []
@@ -76,11 +80,11 @@ export function Navigation() {
           <div className="flex items-center gap-3">
             {/* Dark/light toggle */}
             <button
-              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+              onClick={() => setTheme(isDark ? 'light' : 'dark')}
               className="p-2 rounded-md text-[var(--brand-muted)] hover:text-[var(--brand-text)] transition-colors"
-              aria-label={theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro'}
+              aria-label={isDark ? 'Activar modo claro' : 'Activar modo oscuro'}
             >
-              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+              {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
 
             {/* CTA desktop */}
