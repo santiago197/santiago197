@@ -26,9 +26,9 @@ const playfairDisplay = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Santiago Rodríguez — Full Stack Developer | TypeScript · React · Node.js · .NET',
+  title: 'Santiago Rodríguez — Full Stack Developer | Python · LLM · Node.js · .NET',
   description:
-    'Full Stack Developer con 6+ años de experiencia en TypeScript, React, Node.js y .NET 8. Desarrollo de software con agentes de IA, ERPs empresariales y proyectos en producción. Estudiante de la Maestría en Inteligencia Artificial. Bogotá, Colombia.',
+    'Full Stack Developer con 6+ años de experiencia en Node.js, TypeScript, React y .NET 8. Desarrollo y evaluación de soluciones con LLM en Python y LangGraph. Estudiante de la Maestría en Inteligencia Artificial. Bogotá, Colombia.',
   keywords: [
     'full stack developer colombia',
     'react developer bogota',
@@ -36,11 +36,13 @@ export const metadata: Metadata = {
     'desarrollador .net bogota',
     'ai engineer colombia',
     'desarrollo con agentes de ia',
+    'evaluacion de llm',
+    'python developer bogota',
   ],
   openGraph: {
     title: 'Santiago Rodríguez — Full Stack Developer',
     description:
-      '6+ años en TypeScript, React, Node.js y .NET 8. Desarrollo con agentes de IA. Bogotá, Colombia.',
+      '6+ años en Node.js, TypeScript, React y .NET 8. Soluciones con LLM en Python. Bogotá, Colombia.',
     type: 'website',
   },
 }

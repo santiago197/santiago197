@@ -90,16 +90,18 @@ export function About() {
               <span className="text-[var(--brand-text)] font-medium">
                 {' '}TypeScript, React y Node.js sobre GCP
               </span>
-              , dirigiendo agentes de IA (Claude Code) para entregar módulos completos con
-              pruebas automatizadas, además de .NET 8 y Azure DevOps CI/CD.
+              , y desarrollo soluciones con modelos de lenguaje en{' '}
+              <span className="text-[var(--brand-text)] font-medium">Python y LangGraph</span>.
+              Dirijo agentes de IA (Claude Code) para entregar módulos completos con pruebas
+              automatizadas.
             </p>
             <p>
               Estudio la{' '}
               <span className="text-[var(--brand-text)] font-medium">
                 Maestría en Inteligencia Artificial
               </span>{' '}
-              en la Universidad Sergio Arboleda (primer semestre) para diseñar soluciones
-              escalables apoyadas en IA.
+              en la Universidad Sergio Arboleda. Mi tesis responde una pregunta práctica: cómo
+              medir la calidad, el costo y la latencia de un sistema con LLM antes de confiar en él.
             </p>
           </motion.div>
 

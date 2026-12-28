@@ -9,6 +9,14 @@ interface SkillGroup {
 
 const SKILLS: SkillGroup[] = [
   {
+    label: 'IA y LLM',
+    tags: ['Python', 'LangGraph', 'Claude API', 'OpenAI API', 'Gemini API', 'Evaluación con LLM como juez', 'Claude Code'],
+  },
+  {
+    label: 'Machine learning',
+    tags: ['scikit-learn', 'TensorFlow / Keras', 'Transformers', 'pandas'],
+  },
+  {
     label: 'Backend',
     tags: ['Node.js', 'Effect', '.NET 8', 'C#', 'ASP.NET Core', 'Entity Framework', 'SignalR'],
   },
@@ -23,10 +31,6 @@ const SKILLS: SkillGroup[] = [
   {
     label: 'Cloud y DevOps',
     tags: ['GCP', 'Azure DevOps', 'CI/CD', 'Git', 'Docker (básico)'],
-  },
-  {
-    label: 'IA y agentes',
-    tags: ['Claude Code', 'LangGraph', 'Python', 'Claude API', 'GitHub Copilot', 'Cursor'],
   },
 ]
 
@@ -94,7 +98,7 @@ export function Skills() {
           transition={{ duration: 0.4, delay: 0.3 }}
           className="font-mono text-sm text-[var(--brand-muted)] px-5 py-4 bg-[var(--brand-bg)] border border-[var(--brand-border)] rounded-lg"
         >
-          🔄&nbsp; En proceso: Maestría en IA (primer semestre) · RabbitMQ / Kafka · Inglés B1
+          🔄&nbsp; En proceso: Maestría en IA · RabbitMQ / Kafka · Inglés B1
           (mejora activa)
         </motion.div>
       </div>
