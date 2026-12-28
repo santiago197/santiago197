@@ -14,7 +14,8 @@ function AnimatedStat({ value, suffix = '', label }: StatProps) {
   const isInView = useInView(ref, { once: true })
   const motionVal = useMotionValue(0)
   const spring = useSpring(motionVal, { duration: 1500, bounce: 0 })
-  const [display, setDisplay] = useState('0')
+  // Valor real desde el servidor: así se lee también sin JavaScript.
+  const [display, setDisplay] = useState(value.toString())
 
   useEffect(() => {
     if (isInView) motionVal.set(value)
