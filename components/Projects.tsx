@@ -26,6 +26,15 @@ const PROJECTS: Project[] = [
     accent: '#16A34A',
   },
   {
+    slug: 'mcp-precontratos',
+    title: 'Servidor MCP de precontratos',
+    type: 'Sumz · IA aplicada',
+    description:
+      'Servidor MCP en Python que genera precontratos en Word desde Claude: lee documentos, valida la solicitud y arma el contrato con plantillas aprobadas (mediana de 0,8 segundos en preproducción). Incluye mods para Claude Code que muestran el estado de cada contrato, el costo, los tokens y el tiempo.',
+    stack: ['Python', 'MCP', 'GCP', 'Claude Code'],
+    accent: '#EA580C',
+  },
+  {
     slug: 'evaluacion-modelos',
     title: 'Clasificación de segmentos de contratos',
     type: 'Maestría en IA · NLP',

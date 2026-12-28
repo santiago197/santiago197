@@ -10,7 +10,7 @@ interface SkillGroup {
 const SKILLS: SkillGroup[] = [
   {
     label: 'IA y LLM',
-    tags: ['Python', 'LangGraph', 'Claude API', 'OpenAI API', 'Gemini API', 'Evaluación con LLM como juez', 'Claude Code'],
+    tags: ['Python', 'MCP', 'LangGraph', 'Claude API', 'OpenAI API', 'Gemini API', 'Evaluación con LLM como juez', 'Claude Code'],
   },
   {
     label: 'Machine learning',

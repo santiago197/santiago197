@@ -19,12 +19,13 @@ const EXPERIENCES: ExperienceItem[] = [
     period: 'Jul 2026 – Presente',
     role: 'Full Stack Developer',
     bullets: [
-      'Redacción de contratos con LLM (en curso): Desarrollo en Python y LangGraph un flujo que redacta borradores a partir de una solicitud: un paso genera, otro valida y una persona aprueba siempre.',
+      'Servidor MCP de precontratos (en producción): Desarrollé en Python un servidor MCP con 13 herramientas que lee documentos, valida la solicitud y genera el precontrato en Word desde Claude. El documento sale de plantillas aprobadas y código, sin que el modelo invente cláusulas, y una persona lo revisa siempre.',
+      'Mods para Claude Code: Creé una interfaz visual que muestra el estado de cada contrato y el costo, los tokens y el tiempo de la sesión.',
       'Módulo de contratación (en producción): Construí un módulo completo para contratar proveedores, artistas y eventos, en 2 meses frente a una estimación inicial de 6. Hoy opera en producción con contratación real.',
       'Desarrollo con agentes de IA: Trabajo con Spec-Driven Development (SDD) y, actualmente, ODD con Gentle AI. Dirijo Claude Code en varias sesiones en paralelo, con skills de frontend, design system, backend y testing, con revisión humana y pruebas automatizadas incluidas.',
       'Infraestructura de soporte: almacenamiento de archivos en buckets de GCP, correo transaccional con Resend y autenticación por OTP.',
     ],
-    stack: ['Python', 'LangGraph', 'Node.js', 'Effect', 'TypeScript', 'React', 'PostgreSQL', 'GCP', 'Claude Code'],
+    stack: ['Python', 'MCP', 'LangGraph', 'Node.js', 'Effect', 'TypeScript', 'React', 'PostgreSQL', 'GCP', 'Claude Code'],
   },
   {
     id: 'sinco-srm',
