@@ -1,23 +1,29 @@
 # Santiago Rodríguez
 
-**Full Stack Developer · Backend con TypeScript/Node.js y .NET · IA aplicada** — Bogotá, Colombia
+**Full Stack Developer · Backend con Python, Node.js y .NET · LLM y evaluación de modelos** — Bogotá, Colombia
 
-Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy trabajo en **Sumz** (Grupo Santo Domingo) llevando a producción un módulo de contratación con Node.js, TypeScript, Effect, React, PostgreSQL y GCP. Estudio la **Maestría en Inteligencia Artificial** (Universidad Sergio Arboleda) y desarrollo con agentes de IA siguiendo un proceso de especificación y revisión.
+Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy trabajo en **Sumz** (Grupo Santo Domingo) con un módulo de contratación en producción (Node.js, TypeScript, Effect, React, PostgreSQL, GCP) y un flujo con LLM en Python y LangGraph en curso. Estudio la **Maestría en Inteligencia Artificial** (Universidad Sergio Arboleda) y desarrollo con agentes de IA siguiendo un proceso de especificación y revisión.
 
 [Portafolio web](https://santiagorodriguez.vercel.app) · [LinkedIn](https://www.linkedin.com/in/santiago-rodriguezp/) · [Descargar CV](public/cv/Cv_Santiago_Rodriguez_2026.pdf)
 
 ## ⭐ Proyecto destacado
 
-### [WallyBot](https://wa.me/573505130893): bots de WhatsApp para PYMES colombianas
+### [WallyBot](https://wallybot.co): bots de WhatsApp para PYMES colombianas
 
-SaaS multi-tenant en producción, con clientes activos. **[Prueba el bot de demostración en WhatsApp →](https://wa.me/573505130893)**
+SaaS multi-tenant en producción, con clientes activos. **[Ver el sitio →](https://wallybot.co)**
 
-Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude API
+Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude, OpenAI y Gemini
 
-- **Agendamiento de citas** por WhatsApp, con flujos conversacionales apoyados en IA.
-- **Multi-tenant:** cada negocio tiene su propio bot y configuración.
-- **Panel de administración** (Next.js) y analítica de conversaciones.
-- Integración con la **WhatsApp Cloud API** y la **Claude API**.
+- **Evaluador de conversaciones:** toma chats reales, los compara con el resultado (hubo cita o no), los puntúa con un LLM como juez según una rúbrica por tipo de caso y propone cambios al flujo.
+- **Capa de LLM con failover** entre tres proveedores, timeouts, alerta por caída sostenida y prompt caching.
+- **Webhooks verificados** con HMAC-SHA256 y 143 archivos de pruebas automatizadas.
+- **Panel de administración** en Next.js, con agenda y analítica por negocio.
+
+## 🎓 Proyectos de la Maestría en IA
+
+- **Clasificación de segmentos de contratos** (Python, scikit-learn, Keras, Transformers): cuatro modelos, 3 semillas e intervalos de confianza por bootstrap. TF-IDF empató con un BERT en español (F1 0,815 y 0,817) en 4 segundos frente a casi 3 horas.
+- **Pronóstico de PM2.5 en Bogotá** (Python, TensorFlow; en pareja): red recurrente validada con walk-forward, con error de 4,13 frente a 4,42 µg/m³ de la mejor línea base.
+- **Tesis:** protocolo para medir calidad, costo y latencia de un sistema con LLM frente a una línea base. Ejecución prevista para 2027.
 
 ## 🤖 Cómo uso IA para construir software
 
@@ -30,11 +36,12 @@ Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude API
 
 | Área | Tecnologías |
 |---|---|
+| Python e IA | Python, LangGraph, APIs de Claude, OpenAI y Gemini, scikit-learn, TensorFlow / Keras, Transformers |
 | Backend | Node.js, TypeScript, Effect, .NET 8 / C#, ASP.NET Core, Entity Framework, SignalR |
 | Frontend | React, Next.js, Tailwind CSS, MUI, TanStack Query |
 | Datos | PostgreSQL, SQL Server, Supabase |
 | Cloud y DevOps | GCP, Azure DevOps, CI/CD, Git |
-| IA | Claude Code, LangGraph, Python, Claude API |
+| Desarrollo con agentes | Claude Code |
 
 ## 📂 Otros repositorios
 
@@ -42,7 +49,6 @@ Node.js · Express · Next.js · Supabase · WhatsApp Cloud API · Claude API
 |---|---|
 | [CleanArchitecture](https://github.com/santiago197/CleanArchitecture) · [EventSourcing](https://github.com/santiago197/EventSourcing) | Arquitectura y patrones en C# |
 | [Katas](https://github.com/santiago197/Katas) | Práctica de TDD en C# |
-| [MAI](https://github.com/santiago197/MAI) | Trabajo de la Maestría en IA |
 
 ---
 

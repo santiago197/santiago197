@@ -56,7 +56,7 @@ export function Hero() {
               Full Stack Developer
               <br />
               <span className="text-[var(--brand-text)] font-medium">
-                TypeScript · React · Node.js · .NET 8 · IA aplicada
+                Python · TypeScript · Node.js · .NET 8 · LLM y agentes
               </span>
               <br />
               <span className="text-sm">

@@ -9,12 +9,40 @@ interface Project {
   title: string
   type: string
   description: string
-  url: string
+  url?: string
   stack: string[]
   accent: string
 }
 
 const PROJECTS: Project[] = [
+  {
+    slug: 'bot-whatsapp',
+    title: 'WallyBot',
+    type: 'SaaS · Bots de WhatsApp',
+    description:
+      'Plataforma multi-tenant para PYMES colombianas, con clientes activos. Agenda citas por WhatsApp, conecta tres proveedores de LLM con failover automático e incluye un evaluador que puntúa conversaciones reales con un LLM como juez y sugiere mejoras al flujo.',
+    url: 'https://wallybot.co',
+    stack: ['Node.js', 'Express', 'Next.js', 'Supabase', 'WhatsApp Cloud API', 'Claude API'],
+    accent: '#16A34A',
+  },
+  {
+    slug: 'evaluacion-modelos',
+    title: 'Clasificación de segmentos de contratos',
+    type: 'Maestría en IA · NLP',
+    description:
+      'Comparación de cuatro modelos con 3 semillas e intervalos de confianza por bootstrap. TF-IDF empató con un BERT en español (F1 0,815 y 0,817) con 4 segundos de cómputo frente a casi 3 horas; BERT solo justifica su costo en las clases más difíciles.',
+    stack: ['Python', 'scikit-learn', 'Keras', 'Transformers'],
+    accent: '#7C3AED',
+  },
+  {
+    slug: 'pronostico-pm25',
+    title: 'Pronóstico de PM2.5 en Bogotá',
+    type: 'Maestría en IA · Series de tiempo',
+    description:
+      'Proyecto académico en pareja. Red recurrente GRU que pronostica la calidad del aire a 4 días en cuatro estaciones, validada con walk-forward. Es la única variante que superó de forma concluyente a la mejor línea base (error de 4,13 frente a 4,42 µg/m³).',
+    stack: ['Python', 'TensorFlow', 'Keras', 'pandas'],
+    accent: '#0891B2',
+  },
   {
     slug: 'seleccionadm',
     title: 'Sistema Selección Admins PH',
@@ -58,22 +86,12 @@ const PROJECTS: Project[] = [
   {
     slug: 'enfercare',
     title: 'Enfercare IPS',
-    type: 'Plataforma médica · SaaS',
+    type: 'Sitio web · Salud',
     description:
-      'Plataforma digital para gestión de pacientes y agendamiento de citas médicas. Funcionalidades de registro de historial clínico, comunicación con médicos y notificaciones automáticas.',
-    url: 'https://enfercare.com/',
+      'Sitio web de una IPS en WordPress y Elementor: auditoría de UX/UI móvil, correcciones de diseño y tipografía, y documentación de entrega.',
+    url: 'https://enfercare.com.co/',
     stack: ['WordPress', 'Elementor', 'PHP', 'MySQL'],
     accent: '#DC2626',
-  },
-  {
-    slug: 'bot-whatsapp',
-    title: 'WallyBot',
-    type: 'SaaS · Bots de WhatsApp',
-    description:
-      'Plataforma SaaS multi-tenant de bots de WhatsApp para PYMES colombianas: agendamiento de citas, flujos conversacionales con IA, panel de administración y analítica de conversaciones. Con clientes activos en producción. Prueba el bot de demostración.',
-    url: 'https://api.whatsapp.com/send/?phone=%2B573505130893&text&type=phone_number&app_absent=0',
-    stack: ['Node.js', 'Express', 'Next.js', 'Supabase', 'WhatsApp Cloud API', 'Claude API'],
-    accent: '#16A34A',
   },
 ]
 
@@ -106,6 +124,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
         {/* Hover overlay */}
+        {project.url && (
         <a
           href={project.url}
           target="_blank"
@@ -117,6 +136,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             </span>
           </div>
         </a>
+        )}
         {/* Type badge */}
         <div
           className="absolute top-9 left-3 z-10 font-mono text-[9px] px-2 py-0.5 rounded tracking-wider uppercase text-white"
@@ -146,6 +166,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             </span>
           ))}
         </div>
+        {project.url && (
         <a
           href={project.url}
           target="_blank"
@@ -156,6 +177,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
           Ver proyecto
         </a>
+        )}
       </div>
     </motion.article>
   )
