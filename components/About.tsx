@@ -115,7 +115,7 @@ export function About() {
             className="lg:col-span-2 grid grid-cols-2 gap-4"
           >
             <AnimatedStat value={6} suffix="+" label="años de experiencia" />
-            <AnimatedStat value={3} label="proyectos en producción" />
+            <AnimatedStat value={7} label="productos en producción" />
             <AnimatedStat value={67} suffix="%" label="reducción en tiempo de ejecución" />
             <AnimatedStat value={5} label="certificaciones activas" />
           </motion.div>
