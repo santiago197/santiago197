@@ -15,7 +15,7 @@ No test suite is configured.
 
 ## Architecture
 
-Single-page portfolio built with **Next.js 15 App Router**, **TypeScript**, and **Tailwind CSS**. All content lives on a single route (`app/page.tsx`) that composes 8 section components stacked vertically. Navigation uses smooth scroll via `document.getElementById().scrollIntoView()` — there is no multi-page routing.
+Single-page portfolio built with **Next.js 16 App Router**, **TypeScript**, and **Tailwind CSS**. All content lives on a single route (`app/page.tsx`) that composes the section components stacked vertically. Navigation uses smooth scroll via `document.getElementById().scrollIntoView()` — there is no multi-page routing.
 
 ### Key architectural decisions
 
@@ -31,13 +31,14 @@ Single-page portfolio built with **Next.js 15 App Router**, **TypeScript**, and 
 |---|---|
 | `app/layout.tsx` | Root layout, metadata, ThemeProvider wrapper |
 | `app/page.tsx` | Composes all section components |
-| `components/header.tsx` | Fixed nav with mobile hamburger menu (`"use client"`) |
-| `components/hero-section.tsx` | Profile photo, social links, CTA (`"use client"`) |
-| `components/about-section.tsx` | Bio and skill cards |
-| `components/experience-section.tsx` | Career timeline |
-| `components/skills-section.tsx` | Grouped technical skills |
-| `components/projects-section.tsx` | 3 featured projects |
-| `components/contact-section.tsx` | Form → WhatsApp redirect (`"use client"`) |
+| `components/Navigation.tsx` | Fixed nav, theme toggle and mobile menu |
+| `components/Hero.tsx` | Name, stack, CTAs and CV download |
+| `components/About.tsx` | Bio and stats |
+| `components/Experience.tsx` | Career timeline (`EXPERIENCES` array) |
+| `components/Projects.tsx` | Project cards (`PROJECTS` array; `url` is optional) |
+| `components/Skills.tsx` | Grouped technical skills (`SKILLS` array) |
+| `components/Certifications.tsx` | Platzi diplomas |
+| `components/Contact.tsx` | Form → WhatsApp redirect |
 | `components/footer.tsx` | Footer |
 | `lib/utils.ts` | `cn()` helper (clsx + tailwind-merge) |
 
