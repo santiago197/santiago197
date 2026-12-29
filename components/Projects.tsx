@@ -203,7 +203,7 @@ export function Projects() {
           transition={{ duration: 0.5 }}
           className="font-mono text-xs text-[var(--brand-cyan)] tracking-widest uppercase mb-3"
         >
-          // 04
+          // 05
         </motion.p>
         <motion.h2
           initial={{ opacity: 0, y: 16 }}

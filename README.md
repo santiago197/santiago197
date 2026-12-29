@@ -6,6 +6,17 @@ Ingeniero de sistemas con más de 6 años construyendo software empresarial. Hoy
 
 [Portafolio web](https://santiagorodriguez.vercel.app) · [LinkedIn](https://www.linkedin.com/in/santiago-rodriguezp/) · [Descargar CV](public/cv/Cv_Santiago_Rodriguez_2026.pdf)
 
+## 📈 Impacto
+
+| Problema | Qué creé | Resultado |
+|---|---|---|
+| Cada contrato tomaba cerca de una hora, entre revisar soportes y redactar (estimación del área jurídica) | Servidor MCP en Python que genera el precontrato desde Claude | Borrador en 0,8 s (mediana); 124 de 125 generaciones exitosas en preproducción |
+| Un negocio cotizaba y agendaba a mano | WallyBot, asistente de WhatsApp con IA | De 20-30 a más de 60 citas al mes en su mejor etapa |
+| Un módulo estimado en 6 meses | Desarrollo con agentes de IA en paralelo y revisión humana | En producción en 2 meses |
+| Migrar más de 1.500 proveedores tardaba 60 minutos | Procesamiento paralelo en .NET | 20 minutos (−67 %) |
+
+**[Prueba el demo: ¿por qué no agendó este cliente? →](https://santiagorodriguez.vercel.app/#demo)** Código en [`lib/conversation-evaluator.ts`](lib/conversation-evaluator.ts).
+
 ## ⭐ Proyecto destacado
 
 ### [WallyBot](https://wallybot.co): bots de WhatsApp para PYMES colombianas

@@ -7,6 +7,7 @@ import { Moon, Sun, Menu, X } from 'lucide-react'
 const NAV_LINKS = [
   { id: 'inicio', label: 'Inicio' },
   { id: 'sobre-mi', label: 'Sobre mí' },
+  { id: 'impacto', label: 'Impacto' },
   { id: 'experiencia', label: 'Experiencia' },
   { id: 'proyectos', label: 'Proyectos' },
   { id: 'habilidades', label: 'Habilidades' },
@@ -58,7 +59,7 @@ export function Navigation() {
           </button>
 
           {/* Desktop links */}
-          <ul className="hidden md:flex items-center gap-7" role="list">
+          <ul className="hidden lg:flex items-center gap-7" role="list">
             {NAV_LINKS.map(({ id, label }) => (
               <li key={id}>
                 <button
@@ -90,7 +91,7 @@ export function Navigation() {
             {/* CTA desktop */}
             <button
               onClick={() => scrollTo('contacto')}
-              className="hidden md:inline-flex font-mono text-xs text-[var(--brand-cyan)] border border-[var(--brand-cyan)]/30 px-4 py-2 rounded hover:bg-[var(--brand-cyan)]/10 transition-colors"
+              className="hidden lg:inline-flex font-mono text-xs text-[var(--brand-cyan)] border border-[var(--brand-cyan)]/30 px-4 py-2 rounded hover:bg-[var(--brand-cyan)]/10 transition-colors"
               aria-label="Ir a contacto"
             >
               Contactar →
@@ -99,7 +100,7 @@ export function Navigation() {
             {/* Hamburger mobile */}
             <button
               onClick={() => setMenuOpen((v) => !v)}
-              className="md:hidden p-2 text-[var(--brand-muted)]"
+              className="lg:hidden p-2 text-[var(--brand-muted)]"
               aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
               aria-expanded={menuOpen}
             >
@@ -111,7 +112,7 @@ export function Navigation() {
 
       {/* Mobile menu overlay */}
       {menuOpen && (
-        <div className="fixed inset-0 z-40 bg-[var(--brand-bg)] flex flex-col items-center justify-center gap-8 md:hidden">
+        <div className="fixed inset-0 z-40 bg-[var(--brand-bg)] flex flex-col items-center justify-center gap-8 lg:hidden">
           {NAV_LINKS.map(({ id, label }) => (
             <button
               key={id}

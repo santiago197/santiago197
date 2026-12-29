@@ -19,11 +19,10 @@ const EXPERIENCES: ExperienceItem[] = [
     period: 'Jul 2026 – Presente',
     role: 'Full Stack Developer',
     bullets: [
-      'Servidor MCP de precontratos (en producción): Desarrollé en Python un servidor MCP con 13 herramientas que lee documentos, valida la solicitud y genera el precontrato en Word desde Claude. El documento sale de plantillas aprobadas y código, sin que el modelo invente cláusulas, y una persona lo revisa siempre.',
-      'Mods para Claude Code: Creé una interfaz visual que muestra el estado de cada contrato y el costo, los tokens y el tiempo de la sesión.',
-      'Módulo de contratación (en producción): Construí un módulo completo para contratar proveedores, artistas y eventos, en 2 meses frente a una estimación inicial de 6. Hoy opera en producción con contratación real.',
-      'Desarrollo con agentes de IA: Trabajo con Spec-Driven Development (SDD) y, actualmente, ODD con Gentle AI. Dirijo Claude Code en varias sesiones en paralelo, con skills de frontend, design system, backend y testing, con revisión humana y pruebas automatizadas incluidas.',
-      'Infraestructura de soporte: almacenamiento de archivos en buckets de GCP, correo transaccional con Resend y autenticación por OTP.',
+      'Automaticé la redacción de precontratos: cada uno tomaba cerca de una hora, entre revisar soportes y redactar. Creé en Python un servidor MCP que arma el borrador en Word en 0,8 segundos (mediana en preproducción), con plantillas aprobadas y revisión humana. Está en producción.',
+      'Entregué el módulo de contratación en 2 meses en lugar de los 6 estimados. Hoy gestiona en producción la contratación de proveedores, artistas y eventos.',
+      'Integré agentes de IA al desarrollo: especificaciones primero, varias sesiones de Claude Code en paralelo y revisión de cada entrega, con pruebas automatizadas.',
+      'Hice visible el costo de trabajar con IA: creé mods para Claude Code que muestran el estado de cada contrato, el costo, los tokens y el tiempo de la sesión.',
     ],
     stack: ['Python', 'MCP', 'LangGraph', 'Node.js', 'Effect', 'TypeScript', 'React', 'PostgreSQL', 'GCP', 'Claude Code'],
   },
@@ -33,9 +32,9 @@ const EXPERIENCES: ExperienceItem[] = [
     period: 'May 2024 – Abr 2026',
     role: 'Desarrollador Full Stack',
     bullets: [
-      'Migración paralela (−67% tiempo): Rediseñé el proceso de migración de 1.500+ proveedores desde CSV, reemplazando ejecución síncrona por procesamiento paralelo en .NET. Tiempo: de 60 → 20 minutos. Implementé SignalR para progreso en tiempo real, eliminando el polling.',
-      'Módulo de cumplimiento SAGRILAFT (end-to-end): Diseñé y desarrollé desde el análisis del requerimiento hasta producción: dashboard de control, alertas por vencimiento, notificaciones email e integraciones con APIs externas (TusDatos, Inspektor, Compliance).',
-      'Integraciones con proveedores externos: Implementé consumo de APIs REST para verificación de datos, cubriendo autenticación, normalización de respuestas y trazabilidad.',
+      'Reduje 67 % el tiempo de migración de más de 1.500 proveedores, de 60 a 20 minutos, al pasar de ejecución síncrona a procesamiento paralelo en .NET. Con SignalR, el usuario ve el avance en tiempo real.',
+      'Convertí el control SAGRILAFT en un proceso con alertas automáticas: diseñé el módulo de punta a punta, con dashboard, avisos por vencimiento y verificación en tres servicios externos (TusDatos, Inspektor y Compliance).',
+      'Di trazabilidad a la evaluación de proveedores con integraciones REST que autentican, normalizan y registran cada respuesta.',
     ],
     stack: ['.NET 8', 'C#', 'ASP.NET Core', 'Entity Framework', 'SignalR', 'React', 'TypeScript', 'Zustand', 'TanStack Query', 'Material-UI', 'SQL Server', 'Azure DevOps'],
   },
@@ -95,7 +94,7 @@ export function Experience() {
           transition={{ duration: 0.5 }}
           className="font-mono text-xs text-[var(--brand-cyan)] tracking-widest uppercase mb-3"
         >
-          // 03
+          // 04
         </motion.p>
         <motion.h2
           initial={{ opacity: 0, y: 16 }}

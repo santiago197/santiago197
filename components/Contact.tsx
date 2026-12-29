@@ -54,7 +54,7 @@ export function Contact() {
           transition={{ duration: 0.5 }}
           className="font-mono text-xs text-[var(--brand-cyan)] tracking-widest uppercase mb-3"
         >
-          // 07
+          // 08
         </motion.p>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
