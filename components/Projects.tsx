@@ -87,7 +87,7 @@ const PROJECTS: Project[] = [
     title: 'IED Bagazal',
     type: 'Portal educativo · Pro-bono',
     description:
-      'Portal educativo para institución pública de Bogotá. Sistema de gestión de contenidos, comunicación con la comunidad educativa y publicación de información institucional. Proyecto de impacto social.',
+      'Portal educativo para institución pública de Villeta, Cundinamarca. Sistema de gestión de contenidos, comunicación con la comunidad educativa y publicación de información institucional. Proyecto de impacto social.',
     url: 'https://iedbagazal.edu.co/',
     stack: ['NextJS', 'TypeScript', 'Tailwind CSS', 'Google Analytics', 'Supabase'],
     accent: '#059669',
