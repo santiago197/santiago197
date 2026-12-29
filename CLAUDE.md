@@ -35,6 +35,8 @@ Single-page portfolio built with **Next.js 16 App Router**, **TypeScript**, and 
 | `components/Hero.tsx` | Name, stack, CTAs and CV download |
 | `components/AgentPanel.tsx` | Hero panel: MCP server, agent orchestration, LLM evaluation |
 | `components/About.tsx` | Bio and stats |
+| `components/Impact.tsx` | Problem → solution → result cases (`CASES` array) |
+| `components/ConversationDemo.tsx` | Interactive demo; rules live in `lib/conversation-evaluator.ts` |
 | `components/Experience.tsx` | Career timeline (`EXPERIENCES` array) |
 | `components/Projects.tsx` | Project cards (`PROJECTS` array; `url` is optional) |
 | `components/Skills.tsx` | Grouped technical skills (`SKILLS` array) |

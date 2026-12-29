@@ -69,11 +69,11 @@ export function Hero() {
 
             <motion.div {...fadeUp(0.3)} className="flex flex-col sm:flex-row gap-4">
               <button
-                onClick={() => scrollTo('proyectos')}
+                onClick={() => scrollTo('impacto')}
                 className="px-8 py-3 rounded-md bg-[var(--brand-cyan)] text-white dark:text-[#0A0A0F] font-semibold text-sm hover:opacity-90 transition-opacity"
-                aria-label="Ver proyectos"
+                aria-label="Ver resultados"
               >
-                → Ver proyectos
+                → Ver resultados
               </button>
               <a
                 href="/cv/Cv_Santiago_Rodriguez_2026.pdf"
